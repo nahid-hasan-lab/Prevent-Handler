@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Login</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+</head>
+
+<body class="min-h-screen flex items-center justify-center w-[350px] m-auto ">
+
+    <div class="mockup-phone h-[600px]  rounde">
+        <div class="mockup-phone-camera"></div>
+        <div class="mockup-phone-display text-white grid place-content-center bg-neutral-300">
+
+            <!-- Login Card -->
+            <div class="bg-white w-full max-w-md rounded-2xl shadow-2xl p-8">
+                <form class="mt-6 space-y-5">
+
+                    <!-- Email -->
+                    <div>
+                        <label class="block text-sm font-medium text-gray-700 mb-1">
+                            Mobile Number
+                        </label>
+                        <input id="phone-number" type="text" placeholder="Enter Your Number"
+                            class="w-full px-4 py-3 rounded-lg border border-gray-300 text-black focus:outline-none focus:ring-2 focus:ring-indigo-500" />
+                    </div>
+
+                    <!-- Password -->
+                    <div>
+                        <label class="block text-sm font-medium text-gray-700 mb-1">
+                            4 Digit Pin
+                        </label>
+                        <input type="password" placeholder="Enter 4 Digit Pin" autocomplete="off"
+                            class="w-full px-4 py-3 rounded-lg border border-gray-300  text-black focus:outline-none focus:ring-2 focus:ring-indigo-500" />
+                    </div>
+                    <!-- Button -->
+                    <button id="button-login" type="submit"
+                        class="w-full bg-indigo-600 hover:bg-indigo-700 text-white font-semibold py-3 rounded-lg transition duration-300">
+                        Login
+                    </button>
+
+                </form>
+            </div>
+        </div>
+    </div>
+    <script src="js/login.js"></script>
+</body>
+
+</html>
